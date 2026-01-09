@@ -1,0 +1,4 @@
+spacy==3.7.2
+pandas
+scikit-learn
+pymupdf
